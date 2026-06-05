@@ -1,0 +1,6 @@
+{
+  "name": "Tree Services Experts",
+  "description": "Premium tree service platform featuring an interactive price estimator and an intelligent virtual health diagnostics assistant (TreeDoctor AI) for tree and shrub care.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

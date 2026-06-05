@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Georgia", ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-serif: "Georgia", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Natural Tones Palette */
+  --color-natural-bg: #F9FAF7;
+  --color-natural-pine: #1B3022;
+  --color-natural-sage: #8D9977;
+  --color-natural-dark-sage: #2D4536;
+  --color-natural-bark: #D9C5B2;
+  --color-natural-muted: #5A634D;
+  --color-natural-divider: #E0E5D8;
+  --color-natural-light-divider: #D1D8C5;
+  --color-natural-pale: #E8EBDD;
+  
+  /* Retain fallback colors linked in legacy classes to avoid code breakages */
+  --color-forest-50: #F9FAF7;
+  --color-forest-100: #E8EBDD;
+  --color-forest-600: #1B3022;
+  --color-forest-750: #2D4536;
+  --color-forest-700: #2D4536;
+  --color-forest-800: #153412;
+  --color-forest-900: #0d220b;
+}
+
+/* Base structural overrides to respect premium design constraints */
+html {
+  font-family: var(--font-sans);
+  scroll-behavior: smooth;
+  background-color: #F9FAF7;
+  color: #1B3022;
+}
+
+body {
+  background-color: #F9FAF7;
+  color: #1B3022;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+}
+
+/* Custom fade-in and smooth transitions */
+.fade-in-up {
+  animation: fadeInUp 0.4s ease-out forwards;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
